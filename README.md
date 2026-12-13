@@ -2,6 +2,8 @@
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-3B82F6?style=for-the-badge&logo=github)](https://julien-dubuc.github.io/budget-tracker/)
 
+![Budget Tracker — aperçu du tableau de bord](choc.webp)
+
 *Read this in [English](#english) | Lisez ceci en [Français](#français)*
 
 ---
@@ -12,13 +14,15 @@
 
 ### ✨ Key Features
 
-- 💰 **Income & Expense Tracking**: Easily log transactions with custom categories and frequencies (weekly, monthly, yearly).
-- ⚖️ **Budget Breakdown**: Automatically categorizes expenses into "Needs" and "Wants" following standard financial advice (50/30/20 rule).
-- 🎯 **Savings Goals**: Track your progress towards multiple financial objectives with visual progress bars.
-- 📈 **Interactive Projections**: Calculate how much your current remaining budget could generate in 1, 5, or any custom number of years.
-- 🌍 **Bilingual Interface**: Instantly switch between English and French without reloading.
-- 🔒 **100% Private**: No databases, no servers, no tracking. All data is securely stored in your browser's `localStorage`.
-- 📤 **Export & Share**: Download your financial data as a CSV file (Excel-compatible) or share a quick text summary native to your device.
+- ⚡ **30-second setup**: fill a few monthly amounts (salary, rent, groceries…) and your dashboard is ready, or load a demo.
+- ➕ **Lightning-fast entry**: one sheet for everything (`N` shortcut), smart category detection ("Netflix" → Subscriptions), quick templates, sums like `30+45`, `Shift+Enter` to chain entries.
+- ↩️ **Undo everywhere**: every add / delete / reset can be undone from the toast.
+- 📊 **Finary-style dashboard**: left-to-spend, savings rate, Needs / Wants / Savings split, category breakdown, auto insights.
+- ⚖️ **50/30/20 rule**: see where you stand against each target.
+- 🎯 **Savings goals**: progress rings, ETA, one-tap deposits.
+- 📈 **Compound-interest projection**: monthly savings, duration and return rate, with an interactive chart.
+- 👁️ **Privacy mode** (`H`), 🌗 light/dark theme, 💱 multi-currency, 🌍 FR/EN.
+- 🔒 **100% Private**: no server, no account. Data stays in `localStorage`; JSON backup/restore and CSV export.
 
 ### 🛠️ Tech Stack
 
@@ -34,13 +38,15 @@
 
 ### ✨ Fonctionnalités Principales
 
-- 💰 **Suivi des revenus & dépenses** : Ajoutez facilement des transactions avec des catégories personnalisées et des fréquences (hebdomadaire, mensuelle, annuelle).
-- ⚖️ **Répartition du budget** : Catégorise automatiquement les dépenses en "Besoins" et "Envies" pour vous aider à y voir plus clair.
-- 🎯 **Objectifs d'épargne** : Suivez votre progression vers de multiples objectifs financiers grâce à des barres de progression dynamiques.
-- 📈 **Projections interactives** : Découvrez combien votre reste à vivre actuel pourrait générer dans 1, 5, ou n'importe quel nombre d'années.
-- 🌍 **Interface bilingue** : Basculez instantanément entre le français et l'anglais sans recharger la page.
-- 🔒 **100% Privé** : Aucune base de données, aucun serveur, aucun pistage. Toutes vos données sont stockées en toute sécurité dans le `localStorage` de votre navigateur.
-- 📤 **Export & Partage** : Téléchargez vos données au format CSV (compatible Excel) ou partagez un résumé rapide directement depuis votre appareil.
+- ⚡ **Démarrage en 30 secondes** : quelques montants mensuels (salaire, loyer, courses…) et le tableau de bord est prêt. Ou chargez un exemple.
+- ➕ **Saisie ultra-rapide** : une seule fenêtre pour tout (raccourci `N`), détection automatique de la catégorie (« Netflix » → Abonnements), suggestions en un clic, additions `30+45`, `Maj+Entrée` pour enchaîner.
+- ↩️ **Annulation partout** : chaque ajout, suppression ou remise à zéro peut être annulé depuis la notification.
+- 📊 **Tableau de bord façon Finary** : reste à vivre, taux d'épargne, répartition Besoins / Envies / Épargne, par catégorie, analyses automatiques.
+- ⚖️ **Règle 50/30/20** : où vous en êtes par rapport à chaque cible.
+- 🎯 **Objectifs d'épargne** : anneaux de progression, date estimée, versements en un geste.
+- 📈 **Projection à intérêts composés** : épargne mensuelle, durée et rendement, avec graphique interactif.
+- 👁️ **Mode discret** (`H`), 🌗 thème clair/sombre, 💱 multi-devises, 🌍 FR/EN.
+- 🔒 **100 % privé** : ni serveur ni compte. Données dans le `localStorage`, sauvegarde/restauration JSON et export CSV.
 
 ### 🛠️ Technologies Utilisées
 
